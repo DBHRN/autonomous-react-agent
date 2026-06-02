@@ -1,0 +1,8 @@
+# Seguridad y Entornos
+.env
+env/
+venv/
+__pycache__/
+
+# Archivos de sistema
+.DS_Store
